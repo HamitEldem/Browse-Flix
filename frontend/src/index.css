@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  * {
+    @apply border-b-cyan-950;
+  }
+  body {
+    @apply bg-netflix-black text-netflix-white font-netflix;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-netflix-red hover:bg-netflix-darkRed text-white font-medium py-2 px-6 rounded transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border border-netflix-lightGray text-netflix-lightGray hover:border-white hover:text-white font-medium py-2 px-6 rounded transition-colors duration-200;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 bg-netflix-darkGray border border-netflix-gray rounded text-white placeholder-netflix-lightGray focus:outline-none focus:border-netflix-red transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-netflix-darkGray rounded-lg p-6 shadow-lg;
+  }
+  
+  .movie-card {
+    @apply relative cursor-pointer transition-transform duration-300 hover:scale-105;
+  }
+  
+  .movie-card-overlay {
+    @apply absolute inset-0 bg-netflix-gradient opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-lg flex items-center justify-center;
+  }
+}
